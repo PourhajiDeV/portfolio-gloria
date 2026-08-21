@@ -21,9 +21,9 @@
 
                 <div class="hero-social-proof">
                     <div class="avatars-cluster">
-                        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=150" alt="Customer">
-                        <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?q=80&w=150" alt="Customer">
-                        <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=150" alt="Customer">
+                        <img src="assets/hero-lady1.jpeg" alt="Customer 1">
+                        <img src="assets/hero-lady2.jpeg" alt="Customer 2">
+                        <img src="assets/hero-lady3.jpeg" alt="Customer 3">
                     </div>
                     <div class="proof-meta">
                         <strong>+۱۴,۵۰۰ مصرف‌کننده راضی</strong>
@@ -35,7 +35,7 @@
             <div class="hero-visual-side">
                 <div class="glow-backdrop-circle"></div>
                 <div class="main-portrait-card">
-                    <img src="https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?q=80&w=800" alt="Gloria Model" class="model-img">
+                    <img src="assets/hero-img.jpeg" alt="Gloria Model" class="model-img">
                     <div class="floating-float-card card-top">
                         <div class="f-icon">
                             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><path d="M12 6v6l4 2"></path></svg>
@@ -162,7 +162,7 @@
 
         <div class="cat-pill-grid">
             <a href="shop.php?cat=serum" class="cat-card-modern">
-                <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?q=80&w=400" alt="Serums">
+                <img src="assets/ex-photo1.jpeg" alt="Serums">
                 <div class="cat-content">
                     <span class="cat-badge-small">پرفروش</span>
                     <h3>سرم‌ها و قطره‌های بالینی</h3>
@@ -171,7 +171,7 @@
             </a>
 
             <a href="shop.php?cat=face" class="cat-card-modern">
-                <img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?q=80&w=400" alt="Cleansers">
+                <img src="assets/ex-photo2.jpeg" alt="Cleansers">
                 <div class="cat-content">
                     <span class="cat-badge-small">پایه روتین</span>
                     <h3>شوینده‌ها و فوم‌های لطیف</h3>
@@ -180,7 +180,7 @@
             </a>
 
             <a href="shop.php?cat=lip" class="cat-card-modern">
-                <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?q=80&w=400" alt="Lip Care">
+                <img src="assets/ex-photo3.jpeg" alt="Lip Care">
                 <div class="cat-content">
                     <span class="cat-badge-small">طبیعی</span>
                     <h3>بالم‌های پپتاید و مراقبت لب</h3>
@@ -201,7 +201,7 @@
             <div class="product-glam-card">
                 <div class="p-media">
                     <span class="p-badge best">پرفروش‌ترین</span>
-                    <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?q=80&w=500" alt="Serum">
+                    <img src="assets/ex-photo1.jpeg" alt="Serum">
                     <button class="quick-bag-btn" onclick="alert('محصول با موفقیت به سبد خرید اضافه شد.')">
                         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"></path></svg>
                         افزودن به سبد
@@ -220,7 +220,7 @@
             <div class="product-glam-card">
                 <div class="p-media">
                     <span class="p-badge new">فرمول جدید</span>
-                    <img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?q=80&w=500" alt="Cream">
+                    <img src="assets/ex-photo2.jpeg" alt="Cream">
                     <button class="quick-bag-btn" onclick="alert('محصول با موفقیت به سبد خرید اضافه شد.')">
                         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"></path></svg>
                         افزودن به سبد
@@ -238,7 +238,7 @@
 
             <div class="product-glam-card">
                 <div class="p-media">
-                    <img src="https://images.unsplash.com/photo-1608248597359-5704d9e0e316?q=80&w=500" alt="Toner">
+                    <img src="assets/ex-photo3.jpeg" alt="Toner">
                     <button class="quick-bag-btn" onclick="alert('محصول با موفقیت به سبد خرید اضافه شد.')">
                         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"></path></svg>
                         افزودن به سبد
@@ -257,7 +257,7 @@
             <div class="product-glam-card">
                 <div class="p-media">
                     <span class="p-badge sale">-۲۰٪ تخفیف</span>
-                    <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?q=80&w=500" alt="Lip Balm">
+                    <img src="assets/ex-photo1.jpeg" alt="Lip Balm">
                     <button class="quick-bag-btn" onclick="alert('محصول با موفقیت به سبد خرید اضافه شد.')">
                         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"></path></svg>
                         افزودن به سبد
@@ -367,16 +367,10 @@
                 <a href="contact.php" class="btn-aesthetic-primary">دریافت مشاوره و روتین رایگان</a>
             </div>
             <div class="quiz-visual">
-                <img src="https://images.unsplash.com/photo-1556228453-efd6c1ff04f6?q=80&w=600" alt="Skin Routine Consultation">
+                <img src="assets/hallway.jpeg" alt="Skin Routine Consultation">
             </div>
         </div>
     </section>
 </main>
 
 <?php include 'footer.php'; ?>
-
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
-<script src="app.js"></script>
-</body>
-</html>
