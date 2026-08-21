@@ -21,9 +21,9 @@
 
                 <div class="hero-social-proof">
                     <div class="avatars-cluster">
-                        <img src="assets/hero-lady1.jpeg" alt="Customer 1">
-                        <img src="assets/hero-lady2.jpeg" alt="Customer 2">
-                        <img src="assets/hero-lady3.jpeg" alt="Customer 3">
+                        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=150" alt="Customer 1">
+                        <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?q=80&w=150" alt="Customer 2">
+                        <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=150" alt="Customer 3">
                     </div>
                     <div class="proof-meta">
                         <strong>+۱۴,۵۰۰ مصرف‌کننده راضی</strong>
@@ -35,7 +35,7 @@
             <div class="hero-visual-side">
                 <div class="glow-backdrop-circle"></div>
                 <div class="main-portrait-card">
-                    <img src="assets/hero-img.jpeg" alt="Gloria Model" class="model-img">
+                    <img src="https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?q=80&w=800" alt="Gloria Model" class="model-img">
                     <div class="floating-float-card card-top">
                         <div class="f-icon">
                             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><path d="M12 6v6l4 2"></path></svg>
@@ -162,7 +162,7 @@
 
         <div class="cat-pill-grid">
             <a href="shop.php?cat=serum" class="cat-card-modern">
-                <img src="assets/ex-photo1.jpeg" alt="Serums">
+                <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?q=80&w=600" alt="Serums">
                 <div class="cat-content">
                     <span class="cat-badge-small">پرفروش</span>
                     <h3>سرم‌ها و قطره‌های بالینی</h3>
@@ -171,7 +171,7 @@
             </a>
 
             <a href="shop.php?cat=face" class="cat-card-modern">
-                <img src="assets/ex-photo2.jpeg" alt="Cleansers">
+                <img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?q=80&w=600" alt="Cleansers">
                 <div class="cat-content">
                     <span class="cat-badge-small">پایه روتین</span>
                     <h3>شوینده‌ها و فوم‌های لطیف</h3>
@@ -180,7 +180,7 @@
             </a>
 
             <a href="shop.php?cat=lip" class="cat-card-modern">
-                <img src="assets/ex-photo3.jpeg" alt="Lip Care">
+                <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?q=80&w=600" alt="Lip Care">
                 <div class="cat-content">
                     <span class="cat-badge-small">طبیعی</span>
                     <h3>بالم‌های پپتاید و مراقبت لب</h3>
@@ -201,10 +201,10 @@
             <div class="product-glam-card">
                 <div class="p-media">
                     <span class="p-badge best">پرفروش‌ترین</span>
-                    <img src="assets/ex-photo1.jpeg" alt="Serum">
-                    <button class="quick-bag-btn" onclick="alert('محصول با موفقیت به سبد خرید اضافه شد.')">
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"></path></svg>
-                        افزودن به سبد
+                    <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?q=80&w=500" alt="Serum">
+                    <button class="quick-bag-btn" onclick="openProductDrawer('سرم هیالورونیک اسید ۲٪ خالص + ویتامین B5', '۱,۲۵۰,۰۰۰ تومان', 'https://images.unsplash.com/photo-1620916566398-39f1143ab7be?q=80&w=500', 'سرم آبرسان عمقی با وزن مولکولی ۳ گانه به همراه ویتامین B5 جهت پر کردن خطوط ریز ناشی از بی‌آبی پوست.', ['۳۰ میلی‌لیتر', '۶۰ میلی‌لیتر'], 'هیالورونیک اسید، ویتامین B5، عصاره خیار')">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+                        مشاهده و انتخاب
                     </button>
                 </div>
                 <div class="p-details">
@@ -220,10 +220,10 @@
             <div class="product-glam-card">
                 <div class="p-media">
                     <span class="p-badge new">فرمول جدید</span>
-                    <img src="assets/ex-photo2.jpeg" alt="Cream">
-                    <button class="quick-bag-btn" onclick="alert('محصول با موفقیت به سبد خرید اضافه شد.')">
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"></path></svg>
-                        افزودن به سبد
+                    <img src="https://images.unsplash.com/photo-1599305090598-fe179d501227?q=80&w=500" alt="Cream">
+                    <button class="quick-bag-btn" onclick="openProductDrawer('کرم پپتاید سه‌گانه رفع تیرگی و خطوط ریز', '۸۹۰,۰۰۰ تومان', 'https://images.unsplash.com/photo-1599305090598-fe179d501227?q=80&w=500', 'فرمولاسیون سبک با پپتایدهای مس و کافئین کپسوله شده جهت رفع قطعی تیرگی، پف و چروک‌های دور چشم.', ['۱۵ میلی‌لیتر'], 'پپتاید سه‌گانه، کافئین، نیاسینامید')">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+                        مشاهده و انتخاب
                     </button>
                 </div>
                 <div class="p-details">
@@ -238,10 +238,10 @@
 
             <div class="product-glam-card">
                 <div class="p-media">
-                    <img src="assets/ex-photo3.jpeg" alt="Toner">
-                    <button class="quick-bag-btn" onclick="alert('محصول با موفقیت به سبد خرید اضافه شد.')">
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"></path></svg>
-                        افزودن به سبد
+                    <img src="https://images.unsplash.com/photo-1608248597359-5704d9e0e316?q=80&w=500" alt="Toner">
+                    <button class="quick-bag-btn" onclick="openProductDrawer('تونر آبرسان گلبرگ گل سرخ و سنتلا', '۶۵۰,۰۰۰ تومان', 'https://images.unsplash.com/photo-1608248597359-5704d9e0e316?q=80&w=500', 'تونر بدون الکل حاوی گلبرگ‌های واقعی گل سرخ، عصاره سنتلا و نیاسینامید برای ایجاد شفافیت و لطافت مخملی.', ['۲۰۰ میلی‌لیتر', '۴۰۰ میلی‌لیتر'], 'عصاره گل سرخ، سنتلا آسیاتیکا، پانتنول')">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+                        مشاهده و انتخاب
                     </button>
                 </div>
                 <div class="p-details">
@@ -257,10 +257,10 @@
             <div class="product-glam-card">
                 <div class="p-media">
                     <span class="p-badge sale">-۲۰٪ تخفیف</span>
-                    <img src="assets/ex-photo1.jpeg" alt="Lip Balm">
-                    <button class="quick-bag-btn" onclick="alert('محصول با موفقیت به سبد خرید اضافه شد.')">
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"></path></svg>
-                        افزودن به سبد
+                    <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?q=80&w=500" alt="Lip Balm">
+                    <button class="quick-bag-btn" onclick="openProductDrawer('بالم پپتاید لب عصاره توت فرنگی و کارامل', '۳۳۶,۰۰۰ تومان', 'https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?q=80&w=500', 'بالم مغذی با خاصیت براق‌کنندگی طبیعی، حجم‌دهی ملایم و بازسازی پوسته لب با پپتاید و شی‌باتر ارگانیک.', ['۱۰ گرم'], 'شی‌باتر، روغن بادام شیرین، پپتاید لب')">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+                        مشاهده و انتخاب
                     </button>
                 </div>
                 <div class="p-details">
@@ -293,21 +293,21 @@
                         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><path d="M12 8v8M8 12h8"></path></svg>
                     </div>
                     <h4>نیاسینامید ۵٪ خالص</h4>
-                    <p>کنترل ترشح چربی، یکدست‌کننده رنگ پوست و کاهش چشمگیر لک‌های آفتاب و جوش.</p>
+                    <p>کنترل ترشح چربی، یکدست‌کننده رنگ پوست و کاهش چشمگیر لک‌های آفتاب و جای جوش.</p>
                 </div>
                 <div class="ing-box">
                     <div class="ing-icon">
                         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><path d="M12 8v8M8 12h8"></path></svg>
                     </div>
                     <h4>سرامیدهای سه‌گانه NP</h4>
-                    <p>بازسازی فوری سد دفاعی آسیب‌دیده پوست و محافظت در برابر رادیکال‌های آزاد.</p>
+                    <p>بازسازی فوری سد دفاعی آسیب‌دیده پوست و محافظت کامل در برابر رادیکال‌های آزاد محیطی.</p>
                 </div>
                 <div class="ing-box">
                     <div class="ing-icon">
                         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><path d="M12 8v8M8 12h8"></path></svg>
                     </div>
                     <h4>عصاره سنتلا آسیاتیکا</h4>
-                    <p>تسکین‌دهنده فوق‌العاده قوی برای التیام قرمزی، التهابات پوستی و درمان سوزش.</p>
+                    <p>تسکین‌دهنده فوق‌العاده قوی برای التیام قرمزی، التهابات پوستی و درمان سوزش ناشی از آفتاب.</p>
                 </div>
             </div>
         </div>
@@ -367,10 +367,57 @@
                 <a href="contact.php" class="btn-aesthetic-primary">دریافت مشاوره و روتین رایگان</a>
             </div>
             <div class="quiz-visual">
-                <img src="assets/hallway.jpeg" alt="Skin Routine Consultation">
+                <img src="https://images.unsplash.com/photo-1556228453-efd6c1ff04f6?q=80&w=600" alt="Skin Routine Consultation">
             </div>
         </div>
     </section>
 </main>
+
+<div class="drawer-overlay" id="productDrawerOverlay" onclick="closeProductDrawer()"></div>
+<aside class="luxury-product-drawer" id="luxuryProductDrawer">
+    <div class="drawer-header">
+        <span class="drawer-badge">مشخصات بالینی محصول</span>
+        <button class="drawer-close-btn" onclick="closeProductDrawer()">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        </button>
+    </div>
+    
+    <div class="drawer-body">
+        <div class="drawer-image-box">
+            <img id="drawerImg" src="" alt="Product Showcase">
+        </div>
+        
+        <div class="drawer-info-content">
+            <h2 id="drawerTitle">نام محصول</h2>
+            <div class="drawer-price" id="drawerPrice">۰ تومان</div>
+            
+            <div class="drawer-block">
+                <label>معرفی و عملکرد:</label>
+                <p id="drawerDesc">توضیحات تخصصی محصول...</p>
+            </div>
+
+            <div class="drawer-block" id="drawerVariantsBlock">
+                <label>انتخاب حجم / سایز:</label>
+                <div class="drawer-variants" id="drawerVariantsContainer"></div>
+            </div>
+
+            <div class="drawer-block">
+                <label>ترکیبات کلیدی فعال:</label>
+                <div class="drawer-ingredients-tag" id="drawerIngredients"></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="drawer-footer">
+        <div class="qty-pill">
+            <button onclick="decrementQty()">-</button>
+            <input type="text" id="productQty" value="1" readonly>
+            <button onclick="incrementQty()">+</button>
+        </div>
+        <button class="btn-aesthetic-primary" style="flex: 1; justify-content: center;" onclick="addToCartSuccess()">
+            افزودن به سبد خرید
+        </button>
+    </div>
+</aside>
 
 <?php include 'footer.php'; ?>
