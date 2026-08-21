@@ -2,13 +2,16 @@
 
 <section class="about-hero-clean">
     <div class="container text-center">
-        <span class="glow-pill-tag">پشتیبانی و مشاوره</span>
-        <h1>در کنار شما هستیم برای داشتن پوستی شاداب</h1>
-        <p>جهت بررسی دغدغه‌های پوستی، تداخل ترکیبات روتین یا پیگیری سفارشات با کارشناسان گلوریا در ارتباط باشید.</p>
+        <span class="glow-pill-tag">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+            مشاوره و پشتیبانی آنلاین
+        </span>
+        <h1>همراه شما هستیم برای داشتن پوستی شاداب</h1>
+        <p>جهت بررسی دغدغه‌های پوستی، تداخل ترکیبات روتین یا پیگیری سفارشات با کارشناسان تخصصی گلوریا در ارتباط باشید.</p>
     </div>
 </section>
 
-<main class="container contact-clean-body">
+<main class="container contact-aesthetic-wrap">
     <div class="contact-split-grid">
         <div class="contact-info-panel-clean">
             <div class="status-live-badge">
@@ -17,7 +20,7 @@
             </div>
 
             <h2>دفتر مرکزی و شوروم گلوریا</h2>
-            <p>برای تست بافت محصولات، دریافت مشاوره حضوری یا تست حساسیت می‌توانید به شوروم مرکزی ما مراجعه نمایید.</p>
+            <p>برای تست بافت محصولات، دریافت مشاوره حضوری یا تست حساسیت می‌توانید به شوروم مرکزی ما مراجعه فرمایید.</p>
 
             <div class="contact-card-rows">
                 <div class="crow">

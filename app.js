@@ -66,29 +66,47 @@ function searchProductsLive() {
     applyAllFilters();
 }
 
-function openProductModal(title, price, imgSrc, desc) {
-    let modalTitle = document.getElementById('modalTitle');
-    if (modalTitle) modalTitle.innerText = title;
+function openProductDrawer(title, price, imgSrc, desc, variants = [], ingredients = '') {
+    const drawer = document.getElementById('luxuryProductDrawer');
+    const overlay = document.getElementById('productDrawerOverlay');
     
-    let modalPrice = document.getElementById('modalPrice');
-    if (modalPrice) modalPrice.innerText = price;
-    
-    let modalImg = document.getElementById('modalImg');
-    if (modalImg) modalImg.src = imgSrc;
-    
-    let modalDesc = document.getElementById('modalDesc');
-    if (modalDesc) modalDesc.innerText = desc;
-    
-    let productQty = document.getElementById('productQty');
-    if (productQty) productQty.value = 1;
-    
-    let productModal = document.getElementById('productModal');
-    if (productModal) productModal.style.display = 'flex';
+    document.getElementById('drawerTitle').innerText = title;
+    document.getElementById('drawerPrice').innerText = price;
+    document.getElementById('drawerImg').src = imgSrc;
+    document.getElementById('drawerDesc').innerText = desc;
+    document.getElementById('productQty').value = 1;
+
+    const variantsContainer = document.getElementById('drawerVariantsContainer');
+    const variantsBlock = document.getElementById('drawerVariantsBlock');
+    if (variants.length > 0) {
+        variantsBlock.style.display = 'block';
+        variantsContainer.innerHTML = variants.map((v, i) => `
+            <div class="variant-chip ${i === 0 ? 'active' : ''}" onclick="selectVariant(this)">${v}</div>
+        `).join('');
+    } else {
+        variantsBlock.style.display = 'none';
+    }
+
+    document.getElementById('drawerIngredients').innerText = ingredients || 'ترکیبات ارگانیک و بیوتکنولوژی اختصاصی گلوریا.';
+
+    if (drawer && overlay) {
+        drawer.classList.add('active');
+        overlay.classList.add('active');
+    }
 }
 
-function closeProductModal() {
-    let productModal = document.getElementById('productModal');
-    if (productModal) productModal.style.display = 'none';
+function selectVariant(element) {
+    document.querySelectorAll('.variant-chip').forEach(el => el.classList.remove('active'));
+    element.classList.add('active');
+}
+
+function closeProductDrawer() {
+    const drawer = document.getElementById('luxuryProductDrawer');
+    const overlay = document.getElementById('productDrawerOverlay');
+    if (drawer && overlay) {
+        drawer.classList.remove('active');
+        overlay.classList.remove('active');
+    }
 }
 
 function incrementQty() {
@@ -104,16 +122,9 @@ function decrementQty() {
 }
 
 function addToCartSuccess() {
-    alert('محصول با موفقیت به سبد خرید اضافه شد.');
-    closeProductModal();
+    alert('محصول با موفقیت به سبد روتین اضافه شد.');
+    closeProductDrawer();
 }
-
-window.onclick = function(event) {
-    let modal = document.getElementById('productModal');
-    if (event.target === modal) {
-        closeProductModal();
-    }
-};
 
 window.addEventListener('load', () => {
     if (typeof gsap !== 'undefined') {
