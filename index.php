@@ -373,47 +373,7 @@
     </section>
 </main>
 
-<footer class="aesthetic-footer">
-    <div class="container">
-        <div class="footer-top-cluster">
-            <div class="footer-brand-box">
-                <div class="brand-logo">
-                    <span>GLORIA</span>
-                    <small>CLEAN ORGANIC BEAUTY</small>
-                </div>
-                <p>گلوریا با تکیه بر علم درماتولوژی و عصاره‌های خالص ارگانیک، محصولاتی ایمن و موثر برای دستیابی به درخشش طبیعی پوست خلق می‌کند.</p>
-                <div class="insta-tag">اینستاگرام رسمی: <strong>@gloria_skincare</strong></div>
-            </div>
-
-            <div class="footer-nav-col">
-                <h4>دسترسی سریع</h4>
-                <ul>
-                    <li><a href="shop.php">کالکشن کامل محصولات</a></li>
-                    <li><a href="about.php">داستان و فلسفه گلوریا</a></li>
-                    <li><a href="contact.php">مشاوره آنلاین پوست</a></li>
-                    <li><a href="cart.php">سبد خرید روتین</a></li>
-                </ul>
-            </div>
-
-            <div class="footer-nav-col">
-                <h4>پشتیبانی و دفتر مرکزی</h4>
-                <ul>
-                    <li>تهران، سعادت‌آباد، مرکز خرید رویال، طبقه دوم</li>
-                    <li>شماره تماس: ۰۹۹۰ ۵۷۵ ۳۳۵۷</li>
-                    <li>ایمیل سازمانی: hello@gloriacare.com</li>
-                </ul>
-            </div>
-        </div>
-
-        <div class="footer-bottom-bar">
-            <p>تمامی حقوق برای برند مراقبت از پوست گلوریا محفوظ است.</p>
-            <div class="dev-tag">
-                <span>Designed & Developed By</span>
-                <a href="https://pourhajidev.ir" target="_blank" rel="noopener" class="dev-link">PourhajiDeV <code>&lt;/&gt;</code></a>
-            </div>
-        </div>
-    </div>
-</footer>
+<?php include 'footer.php'; ?>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
