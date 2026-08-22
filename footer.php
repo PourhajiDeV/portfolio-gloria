@@ -46,11 +46,11 @@
             <div class="footer-bottom-bar">
                 <p>تمامی حقوق برای برند مراقبت از پوست گلوریا محفوظ است.</p>
                 <div class="luxury-dev-credit">
-                    <span class="dev-badge-text">Crafted with Precision by</span>
                     <a href="https://pourhajidev.ir" target="_blank" rel="noopener noreferrer" class="dev-pill-link">
                         <span class="dev-author-name">PourhajiDeV</span>
                         <span class="dev-code-sym"><code>&lt;/&gt;</code></span>
                     </a>
+                    <span class="dev-badge-text">Developed by</span>
                 </div>
             </div>
         </div>
